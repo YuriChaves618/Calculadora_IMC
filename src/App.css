@@ -1,0 +1,170 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f7f9;
+  color: #2c3e50;
+}
+
+.header {
+  background: linear-gradient(135deg, #0d47a1, #1976d2);
+  color: #ffffff;
+  padding: 1.2rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.header h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  font-family:sans-serif;
+  color: white;
+  text-align: center;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.main-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 2.5rem auto;
+  padding: 0 1rem;
+}
+
+/* Card do Formulário */
+.calculator-card {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+  flex: 1;
+  min-width: 320px;
+  max-width: 450px;
+}
+
+.form-group {
+  margin-bottom: 1.2rem;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #455a64;
+  margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid #cfd8dc;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+  outline: none;
+  background-color: #fafafa;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus {
+  border-color: #1976d2;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.15);
+}
+
+/* Mensagem de Saudação */
+.saudacao {
+  margin-bottom: 1.2rem;
+  font-size: 0.9rem;
+  color: #1565c0;
+  font-weight: 500;
+  background-color: #e3f2fd;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border-left: 4px solid #1976d2;
+}
+
+/* Botão Calcular */
+button.calculo {
+  width: 100%;
+  padding: 12px;
+  background-color: #1976d2;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button.calculo:hover {
+  background-color: #1565c0;
+}
+
+/* Box de Resultado */
+.Resultado {
+  margin-top: 1.5rem;
+  background-color: #f0f7ff;
+  border: 1px solid #bbdefb;
+  border-radius: 8px;
+  padding: 1.2rem;
+}
+
+.Resultado h3 {
+  color: #0d47a1;
+  font-size: 1.05rem;
+  margin-bottom: 0.8rem;
+  border-bottom: 1px solid #bbdefb;
+  padding-bottom: 6px;
+}
+
+.Resultado p {
+  margin: 6px 0;
+  font-size: 0.92rem;
+  color: #37474f;
+}
+
+.image-card {
+  flex: 1;
+  min-width: 300px;
+  max-width: 420px;
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-card img {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+}
+
+.image-card p {
+  margin-top: 1.2rem;
+  font-weight: 600;
+  color: #37474f;
+  font-size: 0.95rem;
+}
